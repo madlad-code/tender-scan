@@ -1,4 +1,4 @@
-# TED i Sverige, 2026-12-16
+# TED i Sverige, 2026-12-17
 
 Skrivs automatiskt varje morgon efter `tender-scan refresh`. Bara publik
 data från TED (ted.europa.eu): svenska notiser och tilldelade ramavtal.
@@ -7,33 +7,33 @@ data från TED (ted.europa.eu): svenska notiser och tilldelade ramavtal.
 
 | | |
 | --- | --- |
-| Klar | 2026-12-16 19:47:41 UTC |
-| Notiser hämtade | 268 |
-| Ramavtalstilldelningar i fönstret | 66 |
-| Nya ramavtal (XML) | 66 |
+| Klar | 2026-12-17 07:35:38 UTC |
+| Notiser hämtade | 410 |
+| Ramavtalstilldelningar i fönstret | 108 |
+| Nya ramavtal (XML) | 42 |
 
 ## Totalt i databasen
 
 | | |
 | --- | --- |
-| Ramavtal | 66 |
-| Med takvolym | 50 (76 %) |
-| Summa takvolym | 4,3 mdr kr |
-| Tilldelningsrader | 661 |
-| Leverantörer med orgnr | 327 |
-| Notiser | 268 |
+| Ramavtal | 108 |
+| Med takvolym | 83 (77 %) |
+| Summa takvolym | 15,4 mdr kr |
+| Tilldelningsrader | 868 |
+| Leverantörer med orgnr | 440 |
+| Notiser | 410 |
 
 ## Flest ramavtal per CPV-område
 
 | CPV | Område | Ramavtal |
 | --- | --- | ---: |
-| 33 | Medicinsk utrustning | 9 |
-| 71 | Arkitekt- och ingenjörstjänster | 7 |
+| 71 | Arkitekt- och ingenjörstjänster | 17 |
+| 33 | Medicinsk utrustning | 11 |
+| 79 | Företagstjänster | 8 |
+| 50 | Reparation och underhåll | 7 |
+| 90 | Avlopp, avfall och miljö | 7 |
+| 72 | IT-tjänster | 6 |
 | 45 | Byggarbeten | 5 |
-| 72 | IT-tjänster | 5 |
-| 79 | Företagstjänster | 5 |
-| 90 | Avlopp, avfall och miljö | 5 |
-| 15 |  | 3 |
-| 18 |  | 2 |
+| 60 | Transporttjänster | 5 |
 
 Historiken dag för dag ligger i `historik.csv`.
